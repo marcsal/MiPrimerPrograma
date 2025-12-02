@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Tarea 1 — Mostrar datos personales y saludo</title>
+  <link rel="stylesheet" href="style-t1.css">
+  <style>body{margin:0;padding:18px;font-family:Inter,system-ui,Arial}</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="header">
+      <div class="logo">T1</div>
+      <div class="title">
+        <h1>Tarea 1 — Mostrar datos personales y saludo</h1>
+      </div>
+      <div class="nav-actions">
+        <a href="../tarea2/index.html" target="_blank" rel="noopener" class="nav-btn">Ir a Tarea 2</a>
+      </div>
+    </header>
+
+    <main class="card">
+      <h2>Información del alumno (monitorizada automáticamente)</h2>
+      <div style="margin-top:8px">
+        <div><strong>Nombre:</strong> <span id="studentName">Marcos Salcedo</span></div>
+        <div><strong>ID / NIA:</strong> <span id="studentId">msalcedo128</span></div>
+        <div><strong>Asignatura:</strong> <span id="course">Fundamentos de la Informática</span></div>
+      </div>
+
+      <div class="row" style="margin-top:12px">
+        <button id="copyResult" class="btn-ghost small">Copiar resultado</button>
+      </div>
+
+      <div class="result" id="tarea1Result" aria-live="polite">
+        <div class="text muted-small">Los datos del alumno aparecen arriba. Usa "Copiar resultado" para copiar el saludo completo.</div>
+      </div>
+    </main>
+  </div>
+
+  <script src="tarea1.js"></script>
+</body>
+</html>

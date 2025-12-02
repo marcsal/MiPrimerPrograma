@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Tarea 2 — Calcular el máximo entre dos números</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="header">
+      <div class="logo" aria-hidden>
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M3 12a9 9 0 1118 0 9 9 0 01-18 0z" fill="white" opacity="0.06"/>
+          <path d="M7 12l3 3 7-8" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <div class="title">
+        <h1>Tarea 2 — Calcular el máximo entre dos números</h1>
+      </div>
+        <div class="nav-actions">
+          <a href="../tarea1/tarea1.html" target="_blank" rel="noopener" class="nav-btn">Ir a Tarea 1</a>
+        </div>
+    </header>
+
+    <main class="grid">
+      <section class="card">
+        <h2>Calcular el máximo de dos valores introducidos por el usuario</h2>
+        <label>Primer número
+          <input id="numA" type="text" placeholder="Ej. 3.5 o 2">
+        </label>
+        <label>Segundo número
+          <input id="numB" type="text" placeholder="Ej. 4 o 1,2">
+        </label>
+
+        <div class="row">
+          <button id="calcMax" class="small">Calcular máximo</button>
+          <button id="clear" class="btn-ghost small">Borrar</button>
+        </div>
+
+        <div class="samples">Ejemplos:
+          <button data-a="3" data-b="5">3 y 5</button>
+          <button data-a="2" data-b="2">2 y 2</button>
+          <button data-a="1.5" data-b="4.2">1.5 y 4.2</button>
+        </div>
+
+        <div class="result" id="tarea2Result" aria-live="polite">
+          <div class="text muted-small">Introduce dos números y pulsa "Calcular máximo"</div>
+          <div class="actions">
+            <button id="copyResult" class="btn-ghost small">Copiar</button>
+          </div>
+        </div>
+        <div class="bottom-note">Acepta coma o punto como separador decimal.</div>
+      </section>
+
+      <!-- Sección descriptiva eliminada a petición del usuario -->
+    </main>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Tarea 1 — Datos personales</title>
+  <link rel="stylesheet" href="style-t1.css">
+  <style>body{margin:0;padding:18px;font-family:Inter,system-ui,Arial}</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="header">
+      <div class="logo">T1</div>
+      <div class="title">
+        <h1>Tarea 1 — Datos personales</h1>
+        <p class="muted-small">Versión web — paleta cálida. Esta página funciona localmente sin servidor.</p>
+      </div>
+    </header>
+
+    <main class="card">
+      <label>Nombre completo
+        <input id="studentName" type="text" placeholder="Introduce tu nombre aquí">
+      </label>
+      <label>ID / NIA
+        <input id="studentId" type="text" placeholder="Introduce tu ID o NIA">
+      </label>
+
+      <div class="row">
+        <button id="showData">Mostrar datos y saludo</button>
+        <button id="saveLocal" class="btn-ghost small">Guardar</button>
+        <button id="toMain" class="btn-ghost small">Ir a Tarea 2</button>
+      </div>
+
+      <div class="result" id="tarea1Result" aria-live="polite">
+        <div class="text muted-small">Pulsa "Mostrar datos y saludo" para ver el resultado.</div>
+        <div class="actions">
+          <button id="copyResult" class="btn-ghost small">Copiar</button>
+        </div>
+      </div>
+
+      <p class="bottom-note">Puedes guardar tus datos localmente para que aparezcan la próxima vez.</p>
+    </main>
+  </div>
+
+  <script src="tarea1/tarea1.js"></script>
+</body>
+</html>
